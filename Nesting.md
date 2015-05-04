@@ -8,7 +8,9 @@ The quintessential example of this is nesting is a element representing a Multip
 
 ![](https://raw.githubusercontent.com/gitpullgravity/leaf/master/misc/wiki-images/nested-sketch.png)
 
-This allows for greater reusability and composability of elements as they are relieved from knowing both about their parents and children in the rendering tree. An entire tree representing a page might look something like this: 
+This allows for greater reusability and composability of elements as they are relieved from knowing both about their parents and children in the rendering tree. With this paradigm, you do not need to make a Multiple Choice element capable of rendering text, images, math equations, videos, canvas/svg diagrams, etc. You just need to make a single element capable of rendering children, which are also renderable in the leaf framework. 
+
+An entire tree representing a page might look something like this: 
 
 ![](https://raw.githubusercontent.com/gitpullgravity/leaf/master/misc/wiki-images/tree-sketch.png)
 
